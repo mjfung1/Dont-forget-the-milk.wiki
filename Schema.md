@@ -16,7 +16,7 @@ Database Schema
 | id              | integer       |  not null, primary key  |
 | title           | string        |  not null               |
 | body            | text          |  not null               |
-| user_id         | integer       |  not null               |
+| author_id       | integer       |  not null               |
 | created_at      | datetime      |  not null               |
 | updated_at      | datetime      |  not null               |
 
@@ -25,7 +25,7 @@ Database Schema
 | --------------- | ------------- | -----------------------
 | id              | integer       |  not null, primary key  |
 | task_id         | integer       |  not null               |
-| user_id         | integer       |  not null               |
+| author_id       | integer       |  not null               |
 | created_at      | datetime      |  not null               |
 | updated_at      | datetime      |  not null               |
 
